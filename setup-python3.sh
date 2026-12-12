@@ -37,5 +37,7 @@ ${HELPERSPATH}/apt-retry-install.sh python3-aiocsv
 ${HELPERSPATH}/apt-retry-install.sh python3-kubernetes
 
 ${HELPERSPATH}/pip-retry-install.sh nodriver
+${HELPERSPATH}/pip-retry-install.sh dateparser
+${HELPERSPATH}/pip-retry-install.sh price-parser
 
 /usr/bin/python3 --version
