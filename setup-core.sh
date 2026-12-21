@@ -13,7 +13,7 @@ ${HELPERSPATH}/apt-retry-install.sh debconf
 
 aptitude -y full-upgrade --allow-new-upgrades --allow-new-installs
 
-${HELPERSPATH}/apt-retry-install.sh sudo
+${HELPERSPATH}/apt-retry-install.sh sudo-rs
 ${HELPERSPATH}/apt-retry-install.sh nano
 ${HELPERSPATH}/apt-retry-install.sh mc
 ${HELPERSPATH}/apt-retry-install.sh git
