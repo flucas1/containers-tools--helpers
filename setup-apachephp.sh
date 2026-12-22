@@ -15,8 +15,3 @@ PHPMODULE=$(for item in $(ls /etc/apache2/conf-available/php*-fpm.conf) ; do bas
 ${HELPERSPATH}/apt-retry-install.sh php-sqlite3
 ${HELPERSPATH}/apt-retry-install.sh php-gd
 /usr/bin/php -m
-
-PHPVERSION=$(echo $PHPMODULE | awk '{print substr($0,1,length($0)-9)}' | cut -c4-)
-if [ "$PHPVERSION" = "8.4" ] ; then
-  echo "zend.max_allowed_stack_size = -1" > /etc/php/$PHPVERSION/fpm/conf.d/99-stack.ini
-fi
